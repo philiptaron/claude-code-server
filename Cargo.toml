@@ -9,6 +9,6 @@ description = "FUSE filesystem that serves Nix-built Claude Code CLIs to the Cla
 [dependencies]
 clap = { version = "4.6.7", features = ["derive"] }
 env_logger = "0.11.11"
-fuser = "0.18.0"
+fuser = "0.19.0"
 libc = "0.2.191"
 log = "0.4.35"
